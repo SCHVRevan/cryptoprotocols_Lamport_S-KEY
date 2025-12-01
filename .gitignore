@@ -1,0 +1,5 @@
+# Build dir
+build/
+
+# Service IDE files
+.vscode/
